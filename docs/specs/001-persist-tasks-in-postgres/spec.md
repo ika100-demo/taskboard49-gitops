@@ -1,7 +1,7 @@
 ---
 spec_id: 001-persist-tasks-in-postgres
 title: Persist tasks in Postgres and show them in the web UI
-status: approved
+status: done
 priority: P1
 shape: gitops-app
 ---
@@ -91,3 +91,5 @@ People also have no way to use tasks without calling the API by hand: the taskbo
 - 2026-12-16 draft: amend: add the web UI to see and create tasks
 - 2026-12-16 amended: web UI added (AC-001.7 to AC-001.11, stories, non-goals, A9 to A16); title and problem now cover both parts; Postgres criteria unchanged
 - 2026-12-16 approved
+- 2026-12-16 building
+- 2026-12-16 done

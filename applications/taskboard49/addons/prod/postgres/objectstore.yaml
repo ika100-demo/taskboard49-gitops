@@ -1,0 +1,27 @@
+apiVersion: barmancloud.cnpg.io/v1
+kind: ObjectStore
+metadata:
+  name: taskboard49-postgres
+  labels:
+    app.kubernetes.io/name: postgres
+    app.kubernetes.io/part-of: taskboard49
+    app.kubernetes.io/managed-by: gitops-app
+spec:
+  retentionPolicy: 30d
+  configuration:
+    destinationPath: s3://taskboard49-postgres-backups/databases
+    endpointURL: http://taskboard49-postgres-backups-filer.taskboard49-prod.svc:8333
+    s3Credentials:
+      accessKeyId:
+        name: taskboard49-postgres-backups-app
+        key: accessKeyId
+      secretAccessKey:
+        name: taskboard49-postgres-backups-app
+        key: secretAccessKey
+      region:
+        name: taskboard49-postgres-backups-app
+        key: region
+    wal:
+      compression: gzip
+    data:
+      compression: gzip

@@ -1,7 +1,7 @@
 ---
 spec_id: 001-persist-tasks-in-postgres
 title: Persist tasks in Postgres
-status: draft
+status: approved
 priority: P1
 shape: gitops-app
 ---
@@ -65,3 +65,4 @@ The Task API of taskboard49 keeps its tasks in memory (taskboard49-api spec 001)
 - 2026-12-16 created
 - 2026-12-16 priority P1 proposed: P1: normal bug or feature
 - 2026-12-16 amended: dev data question answered (in-memory dev tasks dropped, no migration); recorded as a non-goal
+- 2026-12-16 approved

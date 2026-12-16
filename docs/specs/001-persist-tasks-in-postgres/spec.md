@@ -30,7 +30,7 @@ The Task API of taskboard49 keeps its tasks in memory (taskboard49-api spec 001)
 
 ## Non-goals
 
-- Migrating the tasks currently held in memory by the running dev instance into the database (see Open questions).
+- Migrating the tasks currently held in memory by the running dev instance into the database: switching dev to the database drops them, because dev data is disposable (answered 2026-12-16).
 - Backups, point-in-time restore and a backup schedule for the database (a later spec).
 - Reading a single task, updating, completing or deleting tasks; filtering, sorting options or pagination.
 - Authentication, users and ownership of tasks (unchanged from taskboard49-api spec 001: the endpoints stay open).
@@ -56,7 +56,7 @@ The Task API of taskboard49 keeps its tasks in memory (taskboard49-api spec 001)
 
 ## Open questions
 
-- Switching dev to the database drops the tasks currently held in memory by the running dev instance (they are not migrated). Is that acceptable? (suggested: yes, dev data is disposable and is lost on every restart anyway; affects Non-goals, AC-001.1)
+- ~~Switching dev to the database drops the tasks currently held in memory by the running dev instance (they are not migrated). Is that acceptable? (suggested: yes, dev data is disposable and is lost on every restart anyway; affects Non-goals, AC-001.1)~~ Answered 2026-12-16: yes, the in-memory dev tasks are dropped without migration; dev data is disposable (see Non-goals).
 
 <!-- Priority levels (spec 196) for the product-manager's PRIORITY line: P0 an outage, data loss, a security problem, or something that blocks all other work; P1 a normal bug or feature; the fallback when nothing signals urgency; P2 cosmetic, a convenience, or something with an easy workaround. A reason is "P<n>: <phrase>", one of: P0: outage, data loss, security problem, blocks all other work; P1: normal bug or feature; P2: cosmetic, convenience, easy workaround. -->
 
@@ -64,3 +64,4 @@ The Task API of taskboard49 keeps its tasks in memory (taskboard49-api spec 001)
 
 - 2026-12-16 created
 - 2026-12-16 priority P1 proposed: P1: normal bug or feature
+- 2026-12-16 amended: dev data question answered (in-memory dev tasks dropped, no migration); recorded as a non-goal

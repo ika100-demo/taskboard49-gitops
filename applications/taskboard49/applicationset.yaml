@@ -8,6 +8,7 @@ spec:
   - list:
       elements:
       - name: taskboard49-api
+      - name: taskboard49-web
   template:
     metadata:
       name: '{{name}}-dev'
